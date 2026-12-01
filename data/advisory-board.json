@@ -1,8 +1,33 @@
 [
   {
+    "name": "Megan Davey",
+    "institution": "The Roslin Institute, University of Edinburgh",
+    "website": "https://www.research.ed.ac.uk/en/persons/megan-davey/"
+  },
+  {
+    "name": "Marianne Bronner",
+    "institution": "California Institute of Technology",
+    "website": "https://bronnerlab.caltech.edu/lab-members/marianne-bronner-phd"
+  },
+  {
+    "name": "Guojun Sheng",
+    "institution": "Kumamoto University",
+    "website": "https://ircms.kumamoto-u.ac.jp/members/pis/guojun_sheng/"
+  },
+  {
+    "name": "Pablo Strobl-Mazzulla",
+    "institution": "Instituto Tecnológico de Chascomús, Argentina",
+    "website": "https://intech.conicet.gov.ar/developmental-biology-2/?lan=en"
+  },
+  {
     "name": "Susanne Dietrich",
     "institution": "University of Portsmouth",
     "website": "https://www.port.ac.uk/about-us/structure-and-governance/our-people/our-staff/susanne-dietrich"
+  },
+  {
+    "name": "Irene Yan",
+    "institution": "University of São Paulo",
+    "website": "https://sites.google.com/usp.br/developmental-biology/home"
   },
   {
     "name": "Parker Antin",
@@ -10,13 +35,18 @@
     "website": "https://profiles.arizona.edu/person/pba"
   },
   {
-    "name": "Megan Davey",
-    "institution": "The Roslin Institute, University of Edinburgh",
-    "website": "https://www.research.ed.ac.uk/en/persons/megan-davey/"
+    "name": "Claudio Mello",
+    "institution": "Oregon Health & Science University",
+    "website": "https://www.ohsu.edu/people/claudio-v-mello-md-phd"
   },
   {
-    "name": "Pablo Strobl-Mazzulla",
-    "institution": "Instituto Tecnológico de Chascomús, Argentina",
-    "website": "https://intech.conicet.gov.ar/developmental-biology-2/?lan=en"
+    "name": "Jiri Hejnar",
+    "institution": "Institute of Molecular Genetics of the Czech Academy of Sciences",
+    "website": "https://www.img.cas.cz/group/jiri-hejnar/"
+  },
+  {
+    "name": "Jeffery Barrow",
+    "institution": "Brigham Young University",
+    "website": "https://www.researchgate.net/profile/Jeffery-Barrow"
   }
 ]
