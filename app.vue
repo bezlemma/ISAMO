@@ -11,6 +11,7 @@
               <NuxtLink to="/about" class="px-3 py-2 rounded-md text-sm font-medium text-neutral-600 hover:text-brand transition-colors" active-class="text-brand font-bold">What is ISAMO</NuxtLink>
               <NuxtLink to="/events" class="px-3 py-2 rounded-md text-sm font-medium text-neutral-600 hover:text-brand transition-colors" active-class="text-brand font-bold">Events</NuxtLink>
               <NuxtLink to="/resources" class="px-3 py-2 rounded-md text-sm font-medium text-neutral-600 hover:text-brand transition-colors" active-class="text-brand font-bold">Resources</NuxtLink>
+              <NuxtLink to="/papers" class="px-3 py-2 rounded-md text-sm font-medium text-neutral-600 hover:text-brand transition-colors" active-class="text-brand font-bold">Papers</NuxtLink>
               <NuxtLink to="/who-we-are" class="px-3 py-2 rounded-md text-sm font-medium text-neutral-600 hover:text-brand transition-colors" active-class="text-brand font-bold">Who are we</NuxtLink>
               <NuxtLink to="/membership" class="px-3 py-2 rounded-md text-sm font-medium text-neutral-600 hover:text-brand transition-colors" active-class="text-brand font-bold">Membership</NuxtLink>
             </div>
@@ -35,6 +36,7 @@
           <NuxtLink to="/about" class="block px-3 py-2 rounded-md text-base font-medium text-neutral-600 hover:text-brand hover:bg-gray-50" active-class="text-brand font-bold bg-brand-soft" @click="isOpen = false">What is ISAMO</NuxtLink>
           <NuxtLink to="/events" class="block px-3 py-2 rounded-md text-base font-medium text-neutral-600 hover:text-brand hover:bg-gray-50" active-class="text-brand font-bold bg-brand-soft" @click="isOpen = false">Events</NuxtLink>
           <NuxtLink to="/resources" class="block px-3 py-2 rounded-md text-base font-medium text-neutral-600 hover:text-brand hover:bg-gray-50" active-class="text-brand font-bold bg-brand-soft" @click="isOpen = false">Resources</NuxtLink>
+          <NuxtLink to="/papers" class="block px-3 py-2 rounded-md text-base font-medium text-neutral-600 hover:text-brand hover:bg-gray-50" active-class="text-brand font-bold bg-brand-soft" @click="isOpen = false">Papers</NuxtLink>
           <NuxtLink to="/who-we-are" class="block px-3 py-2 rounded-md text-base font-medium text-neutral-600 hover:text-brand hover:bg-gray-50" active-class="text-brand font-bold bg-brand-soft" @click="isOpen = false">Who are we</NuxtLink>
           <NuxtLink to="/membership" class="block px-3 py-2 rounded-md text-base font-medium text-neutral-600 hover:text-brand hover:bg-gray-50" active-class="text-brand font-bold bg-brand-soft" @click="isOpen = false">Membership</NuxtLink>
         </div>
